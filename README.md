@@ -22,7 +22,7 @@ The main contributions are:
 
 ## Framework
 
-![Overall architecture of TriCoFuse](figures/framework.png)
+![Overall architecture of TriCoFuse](figures/Network_structure.pdf)
 
 *Overall architecture, reproduced from Figure 2 of the manuscript.*
 
