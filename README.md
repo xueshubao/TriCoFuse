@@ -34,25 +34,31 @@ A parameter-shared, four-stage encoder processes PET and CT in separate forward 
 - **CT-specific stream:** uses SS-Conv-SSM blocks to emphasize local anatomical structures.
 - **Fusion stream:** combines hierarchical complementary guidance with modality-specific decoder representations.
 
-Environment
+## Environment
 
 Run the following commands from the repository root.
 
-Create and activate the environment:
+1. Create and activate the environment:
 
+```bash
 conda create -n TriCoFuse python=3.10
 conda activate TriCoFuse
+```
 
-Install PyTorch with CUDA 11.8 support and the remaining dependencies:
+2. Install PyTorch with CUDA 11.8 support and the remaining dependencies:
 
+```bash
 pip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cu118
 pip install -r requirements.txt
+```
 
-Install the selective_scan_cuda_core extension:
+3. Install the `selective_scan_cuda_core` extension:
 
+```bash
 cd models/encoders/selective_scan
 pip install .
 cd ../../..
+```
 
 The manuscript reports training on **two NVIDIA RTX A6000 GPUs**. This is the experimental setup, not a verified minimum hardware requirement. Dependency versions and extension paths from other repositories should not be assumed to apply to TriCoFuse.
 
