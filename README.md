@@ -55,7 +55,7 @@ pip install -r requirements.txt
 3. Install the `selective_scan_cuda_core` extension:
 
 ```bash
-cd models/encoders/selective_scan
+cd Model/Vmamba/selective_scan
 pip install .
 cd ../../..
 ```
