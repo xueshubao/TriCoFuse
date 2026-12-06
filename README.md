@@ -22,7 +22,7 @@ The main contributions are:
 
 ## Framework
 
-![Overall architecture of TriCoFuse](figures/Network_structure.pdf)
+![Overall architecture of TriCoFuse](figures/Network_structure.jpg)
 
 *Overall architecture, reproduced from Figure 2 of the manuscript.*
 
@@ -138,7 +138,7 @@ All values below are **reported in the manuscript**, rather than reproduced by t
 
 ### Qualitative comparison
 
-![Qualitative comparison on PCLT20K](figures/qualitative.png)
+![Qualitative comparison on PCLT20K](figures/Comparisonother.png)
 
 *Figure 7 of the manuscript. Green, red, and blue indicate true-positive, false-positive, and false-negative regions, respectively.*
 
