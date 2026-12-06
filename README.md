@@ -146,11 +146,13 @@ All values below are **reported in the manuscript**, rather than reproduced by t
 
 If you use TriCoFuse in your research, please cite **Preserve and Reconcile: Complementarity-Guided Tri-Stream Learning for PET-CT Lung Tumor Segmentation**.
 
-**TODO:** add the author-approved BibTeX entry and public paper link. The supplied manuscript is anonymized, so author names and publication status are not inferred here.
 
 ## Contact
 
-For questions about TriCoFuse, please open an issue in this repository.
+For questions about TriCoFuse, please contact us at:
+
+- xiaobaoxu@ahnu.edu.cn
+- wjs_19960317@163.com
 
 ## Acknowledgments
 
