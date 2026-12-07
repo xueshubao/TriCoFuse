@@ -158,7 +158,7 @@ If you use TriCoFuse in your research, please cite **Preserve and Reconcile: Com
 For questions about TriCoFuse, please contact us at:
 
 - xiaobaoxu@ahnu.edu.cn
-- wjs_19960317@163.com
+- jasonwu@mail.nankai.edu.cn
 
 ## Acknowledgments
 
